@@ -1,0 +1,134 @@
+:root {
+  color-scheme: light;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  background: #f4f7fb;
+  color: #1b2a41;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px 16px;
+}
+
+.app {
+  width: min(960px, 100%);
+}
+
+.app__header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.app__header h1 {
+  margin-bottom: 8px;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 16px 40px rgba(15, 35, 60, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  display: inline-block;
+}
+
+.textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #d7e0eb;
+  font-size: 1rem;
+  resize: vertical;
+  min-height: 140px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.control {
+  flex: 1;
+  min-width: 180px;
+}
+
+.select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #d7e0eb;
+  font-size: 1rem;
+  background: #fff;
+}
+
+.button {
+  padding: 12px 20px;
+  background: #2f6df6;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+  box-shadow: none;
+}
+
+.button:not(:disabled):hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 16px rgba(47, 109, 246, 0.25);
+}
+
+.status {
+  min-height: 20px;
+  font-size: 0.95rem;
+  color: #58657a;
+}
+
+.status--success {
+  color: #1a7f37;
+}
+
+.status--error {
+  color: #d12c2c;
+}
+
+.output {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.output__box {
+  border-radius: 12px;
+  border: 1px solid #e1e7f0;
+  background: #f9fbff;
+  padding: 16px;
+  min-height: 110px;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #1b2a41;
+}
