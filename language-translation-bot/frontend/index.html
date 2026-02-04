@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Language Translation Bot</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <h1>Language Translation Bot</h1>
+        <p>Translate English text into popular languages instantly.</p>
+      </header>
+
+      <section class="card">
+        <label class="label" for="inputText">Enter text to translate</label>
+        <textarea
+          id="inputText"
+          class="textarea"
+          placeholder="Type your message here..."
+          rows="6"
+        ></textarea>
+
+        <div class="controls">
+          <div class="control">
+            <label class="label" for="targetLanguage">Target language</label>
+            <select id="targetLanguage" class="select">
+              <option value="es">Spanish</option>
+              <option value="fr">French</option>
+              <option value="de">German</option>
+              <option value="hi">Hindi</option>
+              <option value="en">English</option>
+            </select>
+          </div>
+          <button id="translateButton" class="button">Translate</button>
+        </div>
+
+        <div class="status" id="statusMessage" aria-live="polite"></div>
+
+        <div class="output">
+          <label class="label" for="outputText">Translated text</label>
+          <div id="outputText" class="output__box">Your translation will appear here.</div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
